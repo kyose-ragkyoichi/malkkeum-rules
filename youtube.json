@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "pruneKeys": ["adPlacements", "playerAds", "adSlots"],
   "pruneUrl": "/youtubei/v1/player|/playlist\\?list=|watch\\?[tv]=|get_watch\\?",
   "requireKey": "",
@@ -29,5 +29,12 @@
     "ytd-search-pyv-renderer",
     "ytd-compact-promoted-video-renderer"
   ],
-  "sponsorLabels": ["스폰서", "Sponsored"]
+  "sponsorLabels": ["스폰서", "Sponsored"],
+  "pruneEntries": [
+    {
+      "url": "/youtubei/v1/reel/reel_watch_sequence",
+      "array": "entries",
+      "when": "command.reelWatchEndpoint.adClientParams.isAd"
+    }
+  ]
 }
