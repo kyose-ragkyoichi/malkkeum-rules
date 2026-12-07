@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "pruneKeys": ["adPlacements", "playerAds", "adSlots"],
   "pruneUrl": "/youtubei/v1/player|/playlist\\?list=|watch\\?[tv]=|get_watch\\?",
   "requireKey": "",
@@ -27,7 +27,10 @@
     "ytd-rich-item-renderer:has(ad-button-view-model)",
     "ytd-rich-section-renderer:has(ytd-statement-banner-renderer)",
     "ytd-search-pyv-renderer",
-    "ytd-compact-promoted-video-renderer"
+    "ytd-compact-promoted-video-renderer",
+    "yt-overlay-sticker:has(.ytOverlayProductStickerHost)",
+    ".ytOverlayProductStickerHost",
+    "yt-product-sticker-action"
   ],
   "sponsorLabels": ["스폰서", "Sponsored"],
   "pruneEntries": [
