@@ -1,13 +1,25 @@
 {
-  "version": 4,
-  "pruneKeys": ["adPlacements", "playerAds", "adSlots"],
+  "version": 5,
+  "pruneKeys": [
+    "adPlacements",
+    "playerAds",
+    "adSlots"
+  ],
   "pruneUrl": "/youtubei/v1/player|/playlist\\?list=|watch\\?[tv]=|get_watch\\?",
   "requireKey": "",
   "timers": [
-    { "fnIncludes": "[native code]", "delay": 17000, "action": "speedup", "factor": 0.001 }
+    {
+      "fnIncludes": "[native code]",
+      "delay": 17000,
+      "action": "speedup",
+      "factor": 0.001
+    }
   ],
   "outboundReplace": [
-    { "find": "\"clientScreen\":\"WATCH\"", "replace": "\"clientScreen\":\"ADUNIT\"" }
+    {
+      "find": "\"clientScreen\":\"WATCH\"",
+      "replace": "\"clientScreen\":\"ADUNIT\""
+    }
   ],
   "flags": {
     "web_streaming_watch": false
@@ -30,9 +42,21 @@
     "ytd-compact-promoted-video-renderer",
     "yt-overlay-sticker:has(.ytOverlayProductStickerHost)",
     ".ytOverlayProductStickerHost",
-    "yt-product-sticker-action"
+    "yt-product-sticker-action",
+    "ytm-rich-item-renderer:has(ad-slot-renderer)",
+    "ytm-rich-section-renderer:has(ad-slot-renderer)",
+    "ytm-item-section-renderer:has(> ad-slot-renderer)",
+    "ad-slot-renderer",
+    "ytm-promoted-video-renderer",
+    "ytm-promoted-sparkles-web-renderer",
+    "ytm-companion-ad-renderer",
+    "ytm-companion-slot",
+    "ytm-statement-banner-renderer"
   ],
-  "sponsorLabels": ["스폰서", "Sponsored"],
+  "sponsorLabels": [
+    "스폰서",
+    "Sponsored"
+  ],
   "pruneEntries": [
     {
       "url": "/youtubei/v1/reel/reel_watch_sequence",
