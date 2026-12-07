@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "pruneKeys": ["adPlacements", "playerAds", "adSlots"],
+  "pruneUrl": "/youtubei/v1/player|/playlist\\?list=|watch\\?[tv]=|get_watch\\?",
+  "requireKey": "",
+  "timers": [
+    { "fnIncludes": "[native code]", "delay": 17000, "action": "speedup", "factor": 0.001 }
+  ],
+  "outboundReplace": [
+    { "find": "\"clientScreen\":\"WATCH\"", "replace": "\"clientScreen\":\"ADUNIT\"" }
+  ],
+  "flags": {
+    "web_streaming_watch": false
+  },
+  "hideSelectors": [
+    "#player-ads",
+    "#masthead-ad",
+    "ytd-ad-slot-renderer",
+    "ytd-in-feed-ad-layout-renderer",
+    "ytd-banner-promo-renderer",
+    "ytd-promoted-sparkles-web-renderer",
+    ".ytp-ad-overlay-container",
+    ".ytp-ad-message-container",
+    "ytd-rich-item-renderer:has(ytd-ad-slot-renderer)",
+    "ytd-rich-item-renderer:has(ytd-in-feed-ad-layout-renderer)",
+    "ytd-rich-item-renderer:has(feed-ad-metadata-view-model)",
+    "ytd-rich-item-renderer:has(ad-button-view-model)",
+    "ytd-rich-section-renderer:has(ytd-statement-banner-renderer)",
+    "ytd-search-pyv-renderer",
+    "ytd-compact-promoted-video-renderer"
+  ],
+  "sponsorLabels": ["스폰서", "Sponsored"]
+}
