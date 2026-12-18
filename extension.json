@@ -1,0 +1,6 @@
+{
+  "version": "0.5.1",
+  "chrome": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-chrome.zip?v=0.5.1",
+  "firefox": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-firefox.xpi?v=0.5.1",
+  "notes": "새로고침 전부터 열려 있던 탭에서 '요소 숨기기'가 오류를 내던 문제를 고쳤습니다."
+}
