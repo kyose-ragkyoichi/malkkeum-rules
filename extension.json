@@ -1,6 +1,6 @@
 {
-  "version": "0.5.2",
-  "chrome": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-chrome.zip?v=0.5.2",
-  "firefox": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-firefox.xpi?v=0.5.2",
-  "notes": "아이콘을 새로 바꿨습니다."
+  "version": "0.5.3",
+  "chrome": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-chrome.zip?v=0.5.3",
+  "firefox": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-firefox.xpi?v=0.5.3",
+  "notes": "유튜브 차단 화면이 풀린 뒤에도 영상을 가리던 문제를 고치고, 팝업에 문제 신고용 정보 복사를 넣었습니다."
 }
