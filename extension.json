@@ -1,6 +1,6 @@
 {
-  "version": "0.5.4",
-  "chrome": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-chrome.zip?v=0.5.4",
-  "firefox": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-firefox.xpi?v=0.5.4",
-  "notes": "유튜브 경고가 뜨면 순한 방식으로 자동 전환하고, 또 뜨면 유튜브에서만 잠시 쉽니다."
+  "version": "0.5.5",
+  "chrome": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-chrome.zip?v=0.5.5",
+  "firefox": "https://kyose-ragkyoichi.github.io/malkkeum-rules/ext/malkkeum-firefox.xpi?v=0.5.5",
+  "notes": "요소 숨기기에서 빈 곳을 누르면 광고 자리 숨기기가 풀리던 문제와, 하위 주소에서 차단 상태가 잘못 나오던 문제를 고쳤습니다."
 }
